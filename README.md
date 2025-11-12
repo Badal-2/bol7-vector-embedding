@@ -122,3 +122,9 @@ User Query → Gemini Embedding → Vector Search (HNSW)
 
 
 
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/adf04917-084e-44a2-877b-12d5c1baee55" />
+<img width="1919" height="1077" alt="image" src="https://github.com/user-attachments/assets/48bfbf6f-2ff2-409c-81c6-7604ad245408" />
+
+
+
+
